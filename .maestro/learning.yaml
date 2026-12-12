@@ -1,0 +1,30 @@
+appId: in.skillforge.study
+---
+- launchApp:
+    clearState: true
+- tapOn: "Explore without an account"
+- tapOn: "Open my learning journey"
+- tapOn: "JavaScript"
+- tapOn: "Continue Skill check"
+- tapOn: "1"
+- tapOn: "Submit answer"
+- tapOn: "1"
+- tapOn: "Submit answer"
+- tapOn: "Start practice"
+- tapOn: "5"
+- tapOn: "Submit answer"
+- tapOn: "See progress"
+- assertVisible: "Review early"
+- stopApp
+- launchApp
+- tapOn: "Review early"
+- tapOn: "5"
+- tapOn: "Submit answer"
+- tapOn: "See progress"
+- tapOn: "Continue Retest"
+- tapOn: "1"
+- tapOn: "Submit answer"
+- tapOn: "7"
+- tapOn: "Submit answer"
+- assertVisible: "2 / 2 correct"
+

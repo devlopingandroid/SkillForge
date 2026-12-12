@@ -1,0 +1,27 @@
+const { test, expect } = require("@playwright/test");
+test("job target persists, transfers requirements and saves a resume rating",async({page})=>{
+ await page.goto("http://127.0.0.1:8174/jobs");
+ await page.getByRole("textbox",{name:"Target role",exact:true}).fill("Frontend developer");
+ await page.getByRole("textbox",{name:"Company",exact:true}).fill("Demo target");
+ await page.getByRole("textbox",{name:"Job listing URL (optional)",exact:true}).fill("javascript:alert(1)");
+ await page.getByRole("button",{name:"Save job target",exact:true}).click();
+ await expect(page.getByText("Use a public HTTPS job link without login details.",{exact:true})).toBeVisible();
+ await page.getByRole("textbox",{name:"Job listing URL (optional)",exact:true}).fill("https://wellfound.com/jobs");
+ await page.getByRole("textbox",{name:"Job description (optional)",exact:true}).fill("React JavaScript TypeScript");
+ await page.getByRole("button",{name:"Save job target",exact:true}).click();
+ await expect(page.getByRole("button",{name:"Rate resume for this target",exact:true})).toBeVisible();
+ await page.reload();
+ await page.getByRole("button",{name:"Applied",exact:true}).click();
+ await page.reload();
+ await expect(page.getByText("1 applied",{exact:true})).toBeVisible();
+ await page.getByRole("button",{name:"Rate resume for this target",exact:true}).click();
+ await expect(page.getByRole("textbox",{name:"Target role",exact:true})).toHaveValue("Frontend developer");
+ await expect(page.getByRole("textbox",{name:"Job description (optional)",exact:true})).toHaveValue("React JavaScript TypeScript");
+ await page.getByRole("textbox",{name:"Resume text",exact:true}).fill("Education Skills Projects Experience email@example.com https://github.com/demo Built a React JavaScript app that processed 200 records and improved latency 20%.");
+ await page.getByRole("button",{name:"Rate my resume",exact:true}).click();
+ await expect(page.getByText("95",{exact:true})).toBeVisible();
+ await expect(page.getByText("Missing: typescript",{exact:true})).toBeVisible();
+ await page.reload();
+ await expect(page.getByText("95",{exact:true})).toBeVisible();
+ await page.screenshot({path:"../outputs/career-resume-mobile.png",fullPage:true});
+});
