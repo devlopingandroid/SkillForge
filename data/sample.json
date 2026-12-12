@@ -1,0 +1,242 @@
+[
+  {
+    "id": "references-0",
+    "skill": "JavaScript",
+    "tag": "references",
+    "topic": "Shared references",
+    "hint": "Assignment shares the same object. Draw one box with two arrows.",
+    "stage": "check",
+    "prompt": "const a = [1]; const b = a; b.push(5);\na.length?",
+    "options": [
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": "2",
+    "explanation": "push adds one entry to the shared array.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "references-1",
+    "skill": "JavaScript",
+    "tag": "references",
+    "topic": "Shared references",
+    "hint": "Assignment shares the same object. Draw one box with two arrows.",
+    "stage": "practice",
+    "prompt": "const a = {x: 4}; const b = a; b.x++;\na.x?",
+    "options": [
+      "4",
+      "1",
+      "5"
+    ],
+    "answer": "5",
+    "explanation": "Both names point at the same x, which increases by one.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "references-2",
+    "skill": "JavaScript",
+    "tag": "references",
+    "topic": "Shared references",
+    "hint": "Assignment shares the same object. Draw one box with two arrows.",
+    "stage": "retest",
+    "prompt": "const x = [7,8]; const y = x; y.pop();\nx.length?",
+    "options": [
+      "1",
+      "2",
+      "0"
+    ],
+    "answer": "1",
+    "explanation": "pop removes the last element from the shared array.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "scope-0",
+    "skill": "JavaScript",
+    "tag": "scope",
+    "topic": "Block scope",
+    "hint": "A new let inside braces shadows the outer name. Track each binding separately.",
+    "stage": "check",
+    "prompt": "let x = 1; { let x = 4; x++; }\nx outside the block?",
+    "options": [
+      "4",
+      "5",
+      "1"
+    ],
+    "answer": "1",
+    "explanation": "The increment touches only the inner x.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "scope-1",
+    "skill": "JavaScript",
+    "tag": "scope",
+    "topic": "Block scope",
+    "hint": "A new let inside braces shadows the outer name. Track each binding separately.",
+    "stage": "practice",
+    "prompt": "let n = 6; { let n = 2; console.log(n); }\nWhat prints?",
+    "options": [
+      "2",
+      "6",
+      "8"
+    ],
+    "answer": "2",
+    "explanation": "The nearest declaration at the log is the inner n.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "scope-2",
+    "skill": "JavaScript",
+    "tag": "scope",
+    "topic": "Block scope",
+    "hint": "A new let inside braces shadows the outer name. Track each binding separately.",
+    "stage": "retest",
+    "prompt": "let y = 8; { let y = 3; } y--;\nFinal y?",
+    "options": [
+      "2",
+      "7",
+      "8"
+    ],
+    "answer": "7",
+    "explanation": "Outside the braces the decrement applies to 8.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "indices-0",
+    "skill": "DSA",
+    "tag": "indices",
+    "topic": "Array boundaries",
+    "hint": "Count positions from zero. For length n the last index is n − 1.",
+    "stage": "check",
+    "prompt": "A zero-based array has 7 items. What is its last valid index?",
+    "options": [
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "6",
+    "explanation": "Seven positions run from 0 through 6.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "indices-1",
+    "skill": "DSA",
+    "tag": "indices",
+    "topic": "Array boundaries",
+    "hint": "Count positions from zero. For length n the last index is n − 1.",
+    "stage": "practice",
+    "prompt": "In [3, 5, 9, 2], which zero-based index holds 9?",
+    "options": [
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "2",
+    "explanation": "Starting at zero gives 0 for 3, 1 for 5 and 2 for 9.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "indices-2",
+    "skill": "DSA",
+    "tag": "indices",
+    "topic": "Array boundaries",
+    "hint": "Count positions from zero. For length n the last index is n − 1.",
+    "stage": "retest",
+    "prompt": "A nonempty zero-based array ends at index 12. How many items does it hold?",
+    "options": [
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": "13",
+    "explanation": "Include index zero when counting from 0 through 12.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "stack-0",
+    "skill": "DSA",
+    "tag": "stack",
+    "topic": "Stack order",
+    "hint": "The most recent remaining push is on top. Cross out the top item on each pop.",
+    "stage": "check",
+    "prompt": "Start empty. Push 4, push 9, push 2. What does pop return?",
+    "options": [
+      "4",
+      "2",
+      "9"
+    ],
+    "answer": "2",
+    "explanation": "2 arrived last and leaves first.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "stack-1",
+    "skill": "DSA",
+    "tag": "stack",
+    "topic": "Stack order",
+    "hint": "The most recent remaining push is on top. Cross out the top item on each pop.",
+    "stage": "practice",
+    "prompt": "Start empty. Push 1, push 3, pop, push 8. What is on top?",
+    "options": [
+      "3",
+      "1",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "The pop removed 3. Then 8 went above 1.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  },
+  {
+    "id": "stack-2",
+    "skill": "DSA",
+    "tag": "stack",
+    "topic": "Stack order",
+    "hint": "The most recent remaining push is on top. Cross out the top item on each pop.",
+    "stage": "retest",
+    "prompt": "Start empty. Push 5, push 6, push 7, pop. What does the next pop return?",
+    "options": [
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": "6",
+    "explanation": "The first pop removes 7, leaving 6 on top.",
+    "company": null,
+    "timeline": null,
+    "difficulty": "easy",
+    "source": "SkillForge original sample v1"
+  }
+]

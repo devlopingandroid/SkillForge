@@ -31,6 +31,8 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
 
 # typescript
@@ -39,3 +41,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+dist-android/
+test-results/
+playwright-report/
+.dev.vars
+backend/*.db
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.venv/
+*.apk
+*.aab
+*.db-shm
+*.db-wal

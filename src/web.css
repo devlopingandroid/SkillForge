@@ -1,0 +1,57 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: #f5f6fa;
+}
+* {
+  box-sizing: border-box;
+}
+button,
+input,
+textarea,
+a,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+a,
+[role="button"],
+input,
+textarea {
+  touch-action: manipulation;
+}
+*:focus-visible {
+  outline: 3px solid #4165dc !important;
+  outline-offset: 3px !important;
+}
+input:focus,
+textarea:focus {
+  border-color: #4165dc !important;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #66758b;
+}
+::selection {
+  background: #dce5ff;
+  color: #182b4d;
+}
+h1 {
+  margin: 0;
+  font: inherit;
+}
+a {
+  color: inherit;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

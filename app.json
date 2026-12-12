@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "skillforge",
+    "name": "SkillForge",
     "slug": "skillforge",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,10 +16,18 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "in.skillforge.study"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "skillforge",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      "./plugins/with-mobile.cjs"
+    ]
   }
 }
